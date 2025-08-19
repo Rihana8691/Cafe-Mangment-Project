@@ -1,0 +1,2 @@
+﻿ALTER TABLE products 
+Update COLUMN id INT IDENTITY(1,1)
